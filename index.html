@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Form</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="jquery-3.7.1.min.js"></script>
+    <script src="form.js"></script>
+</head>
+<body>
+
+<!-- Header: logo left + big title -->
+<header>
+    <img id="logo" src="logo.png" alt="logo">
+    <h1 class="site-title">COLEGIO DE MONTALBAN</h1>
+</header>
+
+<main>
+    <form id="studentForm">
+<h1>Student Registration</h1>
+<p>Please fill out the form below and press Submit.</p>
+<hr>
+<div id="personalInfo">
+<h2>Personal Information</h2>
+<label>Full name: </label>
+<input id="name" type="text" placeholder="e.g. Juan Dela Cruz" required/>
+<small class="error-msg" id="err-name"></small>
+<br>
+<label>Date of birth: </label>
+<input id="birthdate" type="date" required/>
+<small class="error-msg" id="err-contact"></small>
+<br>
+<label>Age: </label>
+<input id="age" type="number" min="0" max="120" placeholder="18" required/>
+<small class="error-msg" id="err-contact"></small>
+<br>
+<label>Gender: </label>
+<select id="gender" required>
+<option value="">-- select gender --</option>
+<option>Male</option>
+<option>Female</option>
+</select>
+<br>
+<label>Address: </label>
+<input id="address" type="text" placeholder="Home" required/>
+<small class="error-msg" id="err-contact"></small>
+<br>
+<label>Email: </label>
+<input id="email" type="email" placeholder="name@example.com" required />
+<small class="error-msg" id="err-contact"></small>
+<br>
+<label>Contact No. :</label>
+<input id="contact" type="number" placeholder="09123456789" required />
+<small class="error-msg" id="err-contact"></small>
+<br>
+<label>Emergency Contact No. :</label>
+<input id="emergencyContact" type="number" placeholder="09123456789" required />
+<small class="error-msg" id="err-contact"></small>
+<br>
+</div>
+<hr>
+<div id="educationalBackground">
+<h2>Educational Background</h2>
+<label>Elementary School: </label>
+<input id="elementary" type="text" placeholder="Elementary School" required>
+<small class="error-msg" id="err-contact"></small>
+<label>Year Graduated: </label>
+<input id="elementaryGraduated" type="number" placeholder="YYYY" required>
+<small class="error-msg" id="err-contact"></small>
+<br>
+<label>Junior High School: </label>
+<input id="juniorHighschool" type="text" placeholder="National High School" required>
+<small class="error-msg" id="err-contact"></small>
+<label>Year Graduated: </label>
+<input id="juniorHighschoolGraduated" type="number" placeholder="YYYY" required>
+<small class="error-msg" id="err-contact"></small>
+<br>
+<label>Senior High School: </label>
+<input id="seniorHighschool" type="text" placeholder="Senior High School" required>
+<small class="error-msg" id="err-contact"></small>
+<label>Year Graduated: </label>
+<input id="seniorHighschoolGraduated" type="number" placeholder="YYYY" required>
+<small class="error-msg" id="err-contact"></small>
+<br>
+</div>
+<hr>
+<div id="course-program">
+<h2>Program Information</h2>
+<label>Course</label>
+<select id="course" required>
+<option value="">-- select course --</option>
+<option>Bachelor of Science in Information Technology</option>
+<option>Bachelor of Science in Computer Engineering</option>
+<option>Bachelor of Secondary Education major in Science</option>
+<option>Bachelor of Elementary Education - Generalist</option>
+<option>Bachelor of Early Childhood Education</option>
+<option>Bachelor of Technology and Livelihood Education major in Information and Communication Technology</option>
+<option>Bachelor of Science in Business Administration Major in Human Resource Management</option>
+<option>Bachelor of Science in Entrepreneurship</option>
+</select>
+<br>
+<label>Year Level: </label>
+<select id="yearLevel" required>
+<option value="">-- select year level --</option>
+<option>1ST</option>
+<option>2ND</option>
+<option>3RD</option>
+<option>4TH</option>
+</select>
+</div>
+<hr>
+<button type="button" onclick="resetBtn()" >Reset</button>
+<button type="button" onclick="submitForm()">Submit</button>
+
+</form>
+</main>
+</body>
+</html>
